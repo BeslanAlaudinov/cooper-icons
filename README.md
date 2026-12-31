@@ -34,7 +34,7 @@ The [usage guide](docs/usage.md) covers color, stroke weight, accessibility and 
 
 ## Framework packages
 
-Use the [local build instructions](CONTRIBUTING.md#build-and-test-the-framework-packages) to create a preview archive. Each package includes the same drawings as the SVG catalog.
+Each package uses the same drawings as the SVG catalog. Select your framework for installation instructions and examples. To test unreleased changes, [build a local archive](CONTRIBUTING.md#build-and-test-the-framework-packages).
 
 | Framework | Package | Example |
 | --- | --- | --- |

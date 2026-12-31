@@ -32,7 +32,7 @@ npm test
 npm pack
 ```
 
-Install the resulting local archive in a separate project as described in the package README. Use a direct icon import for a smaller React Native bundle.
+Install the resulting archive in a separate app with the matching framework. For example, run `npm install /path/to/cooper-icons-react-0.1.0.tgz` in a React app. Follow the usage examples in the package README. For React Native, install the required version of `react-native-svg` and use direct icon imports to keep the bundle small.
 
 ### Flutter
 

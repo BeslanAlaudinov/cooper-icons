@@ -2,12 +2,10 @@
 
 1,472 SVG icons for Vue 3.2.47 and later in the Vue 3 series. Each component renders an inline SVG with Outline and Bold variants. No icon font, stylesheet or network request is required.
 
-## Install the local preview
-
-From the directory containing the preview archive, run:
+## Installation
 
 ```sh
-npm install ./cooper-icons-vue-0.1.0.tgz
+npm install @cooper-icons/vue
 ```
 
 ## Usage

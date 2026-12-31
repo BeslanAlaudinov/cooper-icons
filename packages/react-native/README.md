@@ -2,18 +2,19 @@
 
 Typed SVG icons for React Native 0.80+ and React 19. The components use `react-native-svg` 15.16 or later in the 15.x series.
 
-## Local installation
+## Installation
 
-Install the native dependency in your app before installing the preview archive. In an Expo project, use `npx expo install react-native-svg` and check that your SDK supports the version range above. For a bare React Native project:
+In a React Native project, install both packages together.
 
 ```sh
-npm install react-native-svg@^15.16.0
+npm install @cooper-icons/react-native react-native-svg@^15.16.0
 ```
 
-Install the archive from its local path:
+In an Expo project, let Expo choose the native dependency. Check that the selected version satisfies the range above.
 
 ```sh
-npm install ./cooper-icons-react-native-0.1.0.tgz
+npx expo install react-native-svg
+npm install @cooper-icons/react-native
 ```
 
 If you added native code, run your project's iOS pod installation step where applicable and rebuild the app.

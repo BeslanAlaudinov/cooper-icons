@@ -1,7 +1,19 @@
 {
   "name": "@cooper-icons/react",
   "version": "0.1.0",
-  "private": true,
+  "keywords": ["cooper-icons", "icons", "svg", "react", "typescript"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeslanAlaudinov/cooper-icons.git",
+    "directory": "packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/BeslanAlaudinov/cooper-icons/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "description": "Cooper Icons for React, with Outline and Bold variants, adjustable weights and TypeScript types.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Beslan Alaudinov",

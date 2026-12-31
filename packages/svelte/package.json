@@ -1,7 +1,19 @@
 {
   "name": "@cooper-icons/svelte",
   "version": "0.1.0",
-  "private": true,
+  "keywords": ["cooper-icons", "icons", "svg", "svelte", "typescript"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeslanAlaudinov/cooper-icons.git",
+    "directory": "packages/svelte"
+  },
+  "bugs": {
+    "url": "https://github.com/BeslanAlaudinov/cooper-icons/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "description": "Cooper Icons for Svelte 5, with Outline and Bold variants, adjustable weights and TypeScript types.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Beslan Alaudinov",

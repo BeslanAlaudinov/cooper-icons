@@ -2,12 +2,10 @@
 
 1,472 Svelte 5 components for inline SVG icons in Outline and Bold. Import the components you use. Each icon includes its own geometry. No network request, icon font or external stylesheet is needed.
 
-## Install the local preview
-
-From your Svelte app, install the preview archive by path.
+## Installation
 
 ```sh
-npm install ./cooper-icons-svelte-0.1.0.tgz
+npm install @cooper-icons/svelte
 ```
 
 Use a bundler that compiles Svelte components, such as SvelteKit or Vite with the Svelte plugin.

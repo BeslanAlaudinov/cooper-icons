@@ -1,7 +1,19 @@
 {
   "name": "@cooper-icons/react-native",
   "version": "0.1.0",
-  "private": true,
+  "keywords": ["cooper-icons", "icons", "svg", "react-native", "react-native-svg"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeslanAlaudinov/cooper-icons.git",
+    "directory": "packages/react-native"
+  },
+  "bugs": {
+    "url": "https://github.com/BeslanAlaudinov/cooper-icons/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "description": "Cooper Icons for React Native with adjustable Outline and Bold artwork.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Beslan Alaudinov",

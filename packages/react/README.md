@@ -2,12 +2,10 @@
 
 1,472 SVG icons for React 18 and 19. Each component renders an inline SVG with Outline and Bold variants. No icon font, stylesheet or network request is required.
 
-## Install the local preview
-
-From the directory containing the preview archive, run:
+## Installation
 
 ```sh
-npm install ./cooper-icons-react-0.1.0.tgz
+npm install @cooper-icons/react
 ```
 
 ## Usage
