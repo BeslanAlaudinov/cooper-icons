@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M5.43 2.21H18.57L16.91 15.71Q16.77 16.83 15.64 16.83H8.36Q7.23 16.83 7.09 15.71Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.28 16.83H16.72V19.6Q16.72 21.79 14.53 21.79H9.47Q7.28 21.79 7.28 19.6Z" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 6.24C13.43 7.87 14.36 9.05 14.36 10.43C14.36 13.53 9.64 13.53 9.64 10.43C9.64 9.05 10.57 7.87 12 6.24Z" id="Shape-03" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path d="M5.703 5.224Q5.384 2.741 7.741 2.741L16.259 2.741Q18.616 2.741 18.297 5.224L16.687 17.63L7.313 17.63L5.703 5.224Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.46 17.8Q7.46 21.44 10.72 21.44L13.28 21.44Q16.54 21.44 16.54 17.8" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 7.27C11.592 7.27 9.845 9.874 9.845 10.864C9.845 12.024 10.806 12.93 12 12.93C13.194 12.93 14.155 12.024 14.155 10.864C14.155 9.874 12.408 7.27 12 7.27Z" id="Shape-01" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
 </svg>

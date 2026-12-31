@@ -12,3 +12,8 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B scripts/check.py
+      - name: Build framework packages from the checked SVGs
+        run: |
+          for framework in react vue svelte react-native flutter; do
+            python3 -B "packages/$framework/build.py"
+          done

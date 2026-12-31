@@ -32,6 +32,18 @@ python scripts/export.py home --style outline --size 20
 
 The [usage guide](docs/usage.md) covers color, stroke weight, accessibility and metadata. No runtime library is required.
 
+## Framework packages
+
+Use the [local build instructions](CONTRIBUTING.md#build-and-test-the-framework-packages) to create a preview archive. Each package includes the same drawings as the SVG catalog.
+
+| Framework | Package | Example |
+| --- | --- | --- |
+| [React](packages/react/README.md) | `@cooper-icons/react` | `<Home size={20} />` |
+| [Vue](packages/vue/README.md) | `@cooper-icons/vue` | `<Home :size="20" />` |
+| [Svelte](packages/svelte/README.md) | `@cooper-icons/svelte` | `<Home size={20} />` |
+| [React Native](packages/react-native/README.md) | `@cooper-icons/react-native` | `<Home size={20} />` |
+| [Flutter](packages/flutter/README.md) | `cooper_icons` | `CooperIcon(CooperIcons.home, size: 20)` |
+
 ## Help and contributions
 
 [Report an issue](https://github.com/BeslanAlaudinov/cooper-icons/issues) with the icon name, style and a short description. See [Contributing](CONTRIBUTING.md) to check a change locally.

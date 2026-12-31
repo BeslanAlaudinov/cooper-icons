@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M3.57 19.58V10.55C3.57 9.161 3.833 7.946 4.294 6.905C4.755 5.863 5.414 4.996 6.204 4.301C6.995 3.607 7.917 3.086 8.905 2.739C9.893 2.392 10.946 2.218 12 2.218C13.054 2.218 14.108 2.392 15.095 2.739C16.083 3.086 17.005 3.607 17.796 4.301C18.586 4.996 19.245 5.863 19.706 6.905C20.167 7.946 20.43 9.161 20.43 10.55V19.58Q20.43 19.68 20.33 19.68H3.67Q3.57 19.68 3.57 19.58Z" id="Frame-01" fill="none" stroke="#18181B" stroke-width="1.68" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M2.17 21.26L21.83 21.26" id="Sill-02" fill="none" stroke="#18181B" stroke-width="2.14" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 2.218L12 19.68" id="Mullion-03" fill="none" stroke="#18181B" stroke-width="1.59" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.657 9.21L20.343 9.21" id="Transom-04" fill="none" stroke="#18181B" stroke-width="1.59" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.57 14.72L20.43 14.72" id="Transom-05" fill="none" stroke="#18181B" stroke-width="1.59" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.816 20.22L3.816 11.1C3.816 5.916 7.025 2.556 12 2.556C16.976 2.556 20.184 5.916 20.184 11.1L20.184 20.22L3.816 20.22Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 2.99L12 20.35" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4.05 10.3L19.95 10.3" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.15 20.85L21.85 20.85" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

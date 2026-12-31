@@ -1,0 +1,8 @@
+/.dart_tool/
+/build/
+/pubspec.lock
+/.flutter-plugins*
+/LICENSE
+/lib/src/icons.g.dart
+/test/catalog.g.dart
+/*.tar.gz
