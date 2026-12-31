@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <circle cx="10.886" cy="10.886" r="8.528" id="Lens-01" fill="none" stroke="#18181B" stroke-width="1.715" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.213 17.213L21.635 21.635" id="Handle-02" fill="none" stroke="#18181B" stroke-width="1.796" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.85 10.16C6.016 9.046 6.536 8.051 7.294 7.294C8.051 6.536 9.046 6.016 10.16 5.85" id="Glint-03" fill="none" stroke="#18181B" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

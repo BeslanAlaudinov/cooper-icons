@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path d="M3.58 10.71L17.55 5.84" id="Line-01" fill="none" stroke="#18181B" stroke-width="2.26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.32 21.68L11.9 7.81L16.48 21.68" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.02 16.83H14.75" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.21 21.68H21.79" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4.13 10.47V16.53" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.67 11.13V18.25" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.847 1.645Q24.025 4.396 21.52 12.057Q21.467 12.218 21.317 12.295Q21.168 12.372 21.007 12.321L17.227 11.131Q17.065 11.08 16.986 10.929Q16.908 10.779 16.959 10.617L16.961 10.609Q18.215 6.877 15.872 5.204Q15.745 5.113 15.71 4.961Q15.676 4.809 15.751 4.672L17.321 1.822Q17.398 1.682 17.549 1.631Q17.701 1.58 17.847 1.645Z" id="Shape-07" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
+  <circle cx="11.9" cy="7.81" r="2.26" id="Circle-08" fill="#18181B"/>
+  <circle cx="4.13" cy="16.03" r="1.99" id="Circle-09" fill="#18181B"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path d="M18.86 14.77L19.24 14.77Q20.598 14.77 21.149 15.321Q21.7 15.872 21.7 17.23L21.7 19.41Q21.7 20.768 21.149 21.319Q20.598 21.87 19.24 21.87L18.86 21.87Q17.502 21.87 16.951 21.319Q16.4 20.768 16.4 19.41L16.4 17.23Q16.4 15.872 16.951 15.321Q17.502 14.77 18.86 14.77Z" id="Shape-01" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path d="M4.76 14.77L5.14 14.77Q6.498 14.77 7.049 15.321Q7.6 15.872 7.6 17.23L7.6 19.41Q7.6 20.768 7.049 21.319Q6.498 21.87 5.14 21.87L4.76 21.87Q3.402 21.87 2.851 21.319Q2.3 20.768 2.3 19.41L2.3 17.23Q2.3 15.872 2.851 15.321Q3.402 14.77 4.76 14.77Z" id="Shape-02" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path d="M18.86 2.13L19.24 2.13Q20.598 2.13 21.149 2.681Q21.7 3.232 21.7 4.59L21.7 6.77Q21.7 8.128 21.149 8.679Q20.598 9.23 19.24 9.23L18.86 9.23Q17.502 9.23 16.951 8.679Q16.4 8.128 16.4 6.77L16.4 4.59Q16.4 3.232 16.951 2.681Q17.502 2.13 18.86 2.13Z" id="Shape-03" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path d="M4.76 2.13L5.14 2.13Q6.498 2.13 7.049 2.681Q7.6 3.232 7.6 4.59L7.6 6.77Q7.6 8.128 7.049 8.679Q6.498 9.23 5.14 9.23L4.76 9.23Q3.402 9.23 2.851 8.679Q2.3 8.128 2.3 6.77L2.3 4.59Q2.3 3.232 2.851 2.681Q3.402 2.13 4.76 2.13Z" id="Shape-04" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path d="M6.91 5.68H17.09" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.83" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.91 18.32H17.09" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.83" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 5.68V18.32" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.83" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

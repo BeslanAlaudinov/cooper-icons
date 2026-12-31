@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path d="M7.969 12.325L3.897 8.252C3.278 7.632 2.968 7.143 2.968 6.654C2.968 6.165 3.278 5.676 3.897 5.056L5.056 3.897C5.676 3.278 6.165 2.968 6.654 2.968C7.143 2.968 7.632 3.278 8.252 3.897L12.325 7.969" id="Ruler-01" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M9.355 5L7.637 6.718" id="Tick-02" fill="none" stroke="#18181B" stroke-width="1.59" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.031 11.675L20.103 15.748C20.722 16.367 21.032 16.857 21.032 17.346C21.032 17.835 20.722 18.325 20.103 18.944L18.944 20.103C18.325 20.722 17.835 21.032 17.346 21.032C16.857 21.032 16.367 20.722 15.748 20.103L11.675 16.031" id="Ruler-03" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M19 14.645L17.282 16.363" id="Tick-04" fill="none" stroke="#18181B" stroke-width="1.59" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.529 18.944L5.007 15.67Q5.325 14.97 5.777 14.517L16.504 3.79Q18.463 1.832 20.316 3.684Q22.168 5.537 20.21 7.496L9.483 18.223Q9.03 18.675 8.33 18.993L5.056 20.471C3.699 21.079 2.921 20.301 3.529 18.944Z" id="Pencil-05" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.807 5.488L18.512 9.193" id="Cap-06" fill="none" stroke="#18181B" stroke-width="1.61" stroke-linecap="butt" stroke-linejoin="round"/>
+</svg>

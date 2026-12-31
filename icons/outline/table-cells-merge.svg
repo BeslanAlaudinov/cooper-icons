@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path d="M6.59 2.14L16.828 2.14C18.285 2.128 20.133 2.127 21.12 3.402C21.717 4.173 21.876 5.215 21.919 6.164C21.968 7.254 21.93 8.352 21.93 9.444L21.93 15.244L21.93 16.725L21.928 17.525L21.926 17.645L21.899 18.164C21.891 18.261 21.882 18.36 21.87 18.458C21.78 19.245 21.571 20.047 21.071 20.659C21 20.745 20.923 20.827 20.84 20.903C20.751 20.986 20.655 21.063 20.554 21.134C20.507 21.167 20.459 21.198 20.41 21.227C20.3 21.294 20.188 21.352 20.072 21.405C19.911 21.479 19.746 21.54 19.577 21.592C19.009 21.767 18.403 21.83 17.813 21.853L14.173 21.86L7.252 21.86C5.743 21.848 3.875 21.894 2.881 20.599C2.131 19.607 2.07 18.233 2.07 17.014L2.07 14.373L2.07 6.772C2.071 5.77 2.094 4.525 2.623 3.607C2.729 3.423 2.855 3.252 3.006 3.099C3.89 2.213 5.412 2.145 6.59 2.14Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.632" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.07 6.905L21.93 6.92" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.643" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M2.07 17.095L21.93 17.08" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.642" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M12 2.793L12 6.93" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 17.055L12 21.207" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.44 12L9.995 12" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.519" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.01 9.96L9.764 11.714L10.05 12L8.296 13.754L8.01 14.04" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.525" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.57 12L14.015 12" id="Line-08" fill="none" stroke="#18181B" stroke-width="1.554" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.99 9.96L14.97 10.98L13.95 12L15.704 13.754L15.99 14.04" id="Line-09" fill="none" stroke="#18181B" stroke-width="1.558" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path d="M5.704 2.264L5.783 2.264C8.159 2.264 9.178 3.267 9.178 5.693L9.178 18.324C9.178 20.705 8.136 21.734 5.764 21.734L5.699 21.734C3.141 21.734 2.335 20.946 2.335 18.344L2.335 5.654C2.336 3.056 3.141 2.264 5.704 2.264Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.625" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.33 8.531L9.18 8.531" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.532" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M2.33 13.469L9.18 13.469" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.532" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M9.176 10.052L12.324 6.906C13.214 6.087 13.954 5.678 14.696 5.678C15.439 5.678 16.184 6.088 17.087 6.907L17.181 7.018C18.072 7.965 18.517 8.671 18.517 9.379C18.517 10.086 18.071 10.795 17.18 11.747L10.819 18.107C10.499 18.411 10.196 18.652 9.911 18.845C9.625 19.037 9.357 19.18 9.106 19.286" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.618" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M14.024 14.9L18.383 14.9C20.814 14.9 21.82 15.92 21.82 18.307L21.82 18.341C21.82 20.731 20.814 21.748 18.39 21.748L5.85 21.748" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.619" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="5.755" cy="18.19" r="1.16" id="Circle-06" fill="#18181B"/>
+</svg>

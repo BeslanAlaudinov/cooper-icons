@@ -1,0 +1,43 @@
+<p align="center">
+  <img src="docs/cooper.svg" width="210" alt="Cooper">
+</p>
+
+# Cooper Icons
+
+1,472 editable icons in 47 categories. Every icon has a **Bold** and an **Outline** SVG on a 24 × 24 grid.
+
+[Browse Bold](icons/bold) / [Browse Outline](icons/outline) / [Find an icon](packages/core/catalog.json) / [Usage guide](docs/usage.md)
+
+| Style | Home | Search | Calendar | Bell | Folder | Bookmark | Settings |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Outline** | ![Home](icons/outline/home.svg) | ![Search](icons/outline/search.svg) | ![Calendar](icons/outline/calendar.svg) | ![Bell](icons/outline/bell.svg) | ![Folder](icons/outline/folder.svg) | ![Bookmark](icons/outline/bookmark.svg) | ![Settings](icons/outline/settings.svg) |
+| **Bold** | ![Home](icons/bold/home.svg) | ![Search](icons/bold/search.svg) | ![Calendar](icons/bold/calendar.svg) | ![Bell](icons/bold/bell.svg) | ![Folder](icons/bold/folder.svg) | ![Bookmark](icons/bold/bookmark.svg) | ![Settings](icons/bold/settings.svg) |
+
+## Use an icon
+
+Copy the SVG you need into your project. For example, copy [Outline Home](icons/outline/home.svg) to `icons/home.svg`, then reference it in HTML.
+
+```html
+<a href="/">
+  <img src="icons/home.svg" width="20" height="20" alt="">
+  Home
+</a>
+```
+
+For inline SVG that inherits the text color, run this command from the repository root with Python 3.10 or later.
+
+```sh
+python scripts/export.py home --style outline --size 20
+```
+
+The [usage guide](docs/usage.md) covers color, stroke weight, accessibility and metadata. No runtime library is required.
+
+## Help and contributions
+
+[Report an issue](https://github.com/BeslanAlaudinov/cooper-icons/issues) with the icon name, style and a short description. See [Contributing](CONTRIBUTING.md) to check a change locally.
+
+## Author and license
+
+Created by Beslan Alaudinov ([@BeslanAlaudinov](https://github.com/BeslanAlaudinov)).
+
+Free to use and edit in permitted personal, commercial and client projects. Attribution is optional. The [Cooper Icons License](LICENSE) lists restricted uses and rules for redistribution.

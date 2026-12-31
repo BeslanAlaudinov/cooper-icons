@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <path d="M12.368 3.153Q12.796 2.346 13.559 2.842L14.264 3.299Q15.019 3.79 14.643 4.643L12.431 10.455L16.841 6.07Q17.468 5.38 18.222 5.87L18.927 6.328Q19.69 6.823 19.127 7.543L9.263 20.382Q8.004 22.008 5.841 20.603Q3.677 19.198 4.651 17.386L12.368 3.153Z" id="Clip-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.155 17.039L5.841 20.603" id="Slit-02" fill="none" stroke="#18181B" stroke-width="1.51" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="10.432" cy="13.533" r="1.39" id="Pin-03" fill="#18181B"/>
+</svg>
