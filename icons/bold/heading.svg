@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M5.87 3.78V20.22" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M18.13 3.78V20.22" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M6.07 12H17.93" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.12 3.78H8.62" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.38 3.78H20.88" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.12 20.22H8.62" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.38 20.22H20.88" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.87 3.78V20.22" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.13 3.78V20.22" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.07 12H17.93" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.12 3.78H8.62" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.38 3.78H20.88" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.12 20.22H8.62" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.38 20.22H20.88" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

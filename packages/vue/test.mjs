@@ -39,8 +39,11 @@ test("SVG attributes, title, labels and decorative defaults", async () => {
   assert.match(await render(icons.Bell, { title: "Bell", "aria-hidden": true }), /aria-hidden="true"/)
 })
 
-test("weight preserves line offsets, adjusts dots and respects fixed Bold", async () => {
-  assert.match(await render(icons.ArrowRight, {weight: "1.85"}), /stroke-width="1.91"/)
+test("weight sets uniform strokes, adjusts dots and respects fixed Bold", async () => {
+  const bank = await render(icons.Bank)
+  assert.equal(bank, await render(icons.Bank, {weight: 1.5}))
+  assert.deepEqual([...bank.matchAll(/stroke-width="([^"]+)"/g)].map(m => m[1]), Array(5).fill("1.5"))
+  assert.match(await render(icons.ArrowRight, {weight: "1.85"}), /stroke-width="1.85"/)
   assert.equal(await render(icons.Home, {variant:"bold"}), await render(icons.Home, {variant:"bold", weight:2}))
   assert.equal(await render(icons.ArrowRight, {weight:0}), await render(icons.ArrowRight, {weight:1.4}))
   assert.equal(await render(icons.Home, {weight:3}), await render(icons.Home, {weight:2}))

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M9.79 11.05V4.58C9.79 1.33 14.21 1.33 14.21 4.58V11.05Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M2.16 20.85L4.34 13.38Q5.02 11.05 7.45 11.05H16.55Q18.98 11.05 19.66 13.38L21.84 20.85Z" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.149 17.46L20.851 17.46" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.62" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M8.241 11.67L7.09 17.46" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.759 11.67L16.91 17.46" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.79 11.05V4.58C9.79 1.33 14.21 1.33 14.21 4.58V11.05Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.16 20.85L4.34 13.38Q5.02 11.05 7.45 11.05H16.55Q18.98 11.05 19.66 13.38L21.84 20.85Z" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.149 17.46L20.851 17.46" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M8.241 11.67L7.09 17.46" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.759 11.67L16.91 17.46" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

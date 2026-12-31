@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M2.512 7.839L2.512 6.892Q2.512 2.512 6.893 2.512L7.839 2.512" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.771" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16.165 2.516L17.201 2.516Q21.484 2.516 21.484 6.799L21.484 7.835" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.779" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M21.484 16.166L21.484 17.193Q21.484 21.484 17.191 21.484L16.166 21.484" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.782" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.839 21.488L6.895 21.488Q2.512 21.488 2.512 17.105L2.512 16.161" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.772" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M10.709 7.034L13.292 7.034C16.403 7.034 16.966 7.599 16.966 10.709L16.966 13.293C16.966 16.4 16.402 16.966 13.294 16.966L10.708 16.966C7.599 16.966 7.034 16.402 7.034 13.294L7.034 10.708C7.034 7.598 7.597 7.034 10.709 7.034Z" id="Frame-05" fill="none" stroke="#18181B" stroke-width="1.707" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.512 7.839L2.512 6.892Q2.512 2.512 6.893 2.512L7.839 2.512" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.165 2.516L17.201 2.516Q21.484 2.516 21.484 6.799L21.484 7.835" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.484 16.166L21.484 17.193Q21.484 21.484 17.191 21.484L16.166 21.484" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.839 21.488L6.895 21.488Q2.512 21.488 2.512 17.105L2.512 16.161" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.709 7.034L13.292 7.034C16.403 7.034 16.966 7.599 16.966 10.709L16.966 13.293C16.966 16.4 16.402 16.966 13.294 16.966L10.708 16.966C7.599 16.966 7.034 16.402 7.034 13.294L7.034 10.708C7.034 7.598 7.597 7.034 10.709 7.034Z" id="Frame-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

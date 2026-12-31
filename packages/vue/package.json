@@ -1,7 +1,8 @@
 {
   "name": "@cooper-icons/vue",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "keywords": ["cooper-icons", "icons", "svg", "vue", "typescript"],
+  "homepage": "https://github.com/BeslanAlaudinov/cooper-icons/tree/main/packages/vue",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/BeslanAlaudinov/cooper-icons.git",

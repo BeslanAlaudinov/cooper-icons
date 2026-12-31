@@ -7,13 +7,15 @@ Include the icon ID, style, display size and weight. Describe the expected resul
 ## Propose a change
 
 1. Keep the 24 × 24 viewBox and preserve existing icon IDs. Use lowercase names with hyphens for new icons.
-2. Provide both SVGs under `icons/outline` and `icons/bold`. Use original artwork with named path or circle layers. Check the result at 16, 20 and 40 px.
-3. Update [the catalog](packages/core/catalog.json) in alphabetical order. Add English search terms. Set `shared` to true only when the two drawings match.
+2. Provide both SVGs under `icons/outline` and `icons/bold`. Use original artwork with named path or circle layers. Set every adjustable stroke to 1.5 on the 24-unit grid. Check the result at 16, 20 and 40 px.
+3. Update [the catalog](packages/core/catalog.json) in alphabetical order. Include the display `name` and English search terms. Set `shared` to true only when the two drawings match.
 4. Run the checks from the repository root with Python 3.10 or later.
 
 ```sh
 python -B scripts/check.py
 ```
+
+Maintainers import accepted changes into the editable master catalog and regenerate the public files before release. Changes made only to the generated SVGs will be lost on the next export.
 
 The checks cover icon pairs, duplicate drawings, SVG structure, metadata and adjustable weights. Include before-and-after images for visual changes.
 
@@ -23,25 +25,25 @@ Each generator reads the same SVG pairs and weight tables using Python 3.10 or l
 
 ### React, Vue, Svelte and React Native
 
-Use Node.js 24 LTS and npm. Start in the repository root and replace `react` with `vue`, `svelte` or `react-native` as needed.
+Use Node.js 24 LTS and npm. Commit dependency lockfiles when updating dependencies. Start in the repository root and replace `react` with `vue`, `svelte` or `react-native` as needed.
 
 ```sh
 cd packages/react
-npm install
+npm ci --ignore-scripts
 npm test
 npm pack
 ```
 
-Install the resulting archive in a separate app with the matching framework. For example, run `npm install /path/to/cooper-icons-react-0.1.0.tgz` in a React app. Follow the usage examples in the package README. For React Native, install the required version of `react-native-svg` and use direct icon imports to keep the bundle small.
+Install the resulting archive in a separate app with the matching framework. For example, run `npm install /path/to/cooper-icons-react-0.2.0.tgz` in a React app. Follow the usage examples in the package README. For React Native, install the required version of `react-native-svg` and use direct icon imports to keep the bundle small.
 
 ### Flutter
 
-Add the Flutter SDK to PATH. From the repository root:
+Add Flutter 3.50.4 to PATH to reproduce the locked test environment. From the repository root:
 
 ```sh
 cd packages/flutter
 python -B build.py
-flutter pub get
+flutter pub get --enforce-lockfile
 flutter analyze
 flutter test
 python -B verify.py

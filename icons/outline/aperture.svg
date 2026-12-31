@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M21.80000 12.00000A9.8 9.8 0 0 1 21.66701 13.60903A9.8 9.8 0 0 1 18.92965 18.92965A9.8 9.8 0 0 1 16.72119 20.58781A9.8 9.8 0 0 1 12.00000 21.80000A9.8 9.8 0 0 1 7.21151 20.55046A9.8 9.8 0 0 1 5.07035 18.92965A9.8 9.8 0 0 1 2.94598 15.75030A9.8 9.8 0 0 1 2.20000 12.00000A9.8 9.8 0 0 1 2.58912 9.26589A9.8 9.8 0 0 1 5.07035 5.07035A9.8 9.8 0 0 1 8.24970 2.94598A9.8 9.8 0 0 1 12.00000 2.20000A9.8 9.8 0 0 1 18.92965 5.07035A9.8 9.8 0 0 1 21.66701 10.39097A9.8 9.8 0 0 1 21.80000 12.00000Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.974 15.507L4.333 5.828" id="Blade-02" fill="none" stroke="#18181B" stroke-width="1.592" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M13.971 15.497L2.849 15.497" id="Blade-03" fill="none" stroke="#18181B" stroke-width="1.634" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16.04 12L10.453 21.644" id="Blade-04" fill="none" stroke="#18181B" stroke-width="1.627" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M14.041 8.493L19.612 18.172" id="Blade-05" fill="none" stroke="#18181B" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.974 8.493L21.096 8.493" id="Blade-06" fill="none" stroke="#18181B" stroke-width="1.616" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.985 12L13.537 2.321" id="Blade-07" fill="none" stroke="#18181B" stroke-width="1.634" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.80000 12.00000A9.8 9.8 0 0 1 21.66701 13.60903A9.8 9.8 0 0 1 18.92965 18.92965A9.8 9.8 0 0 1 16.72119 20.58781A9.8 9.8 0 0 1 12.00000 21.80000A9.8 9.8 0 0 1 7.21151 20.55046A9.8 9.8 0 0 1 5.07035 18.92965A9.8 9.8 0 0 1 2.94598 15.75030A9.8 9.8 0 0 1 2.20000 12.00000A9.8 9.8 0 0 1 2.58912 9.26589A9.8 9.8 0 0 1 5.07035 5.07035A9.8 9.8 0 0 1 8.24970 2.94598A9.8 9.8 0 0 1 12.00000 2.20000A9.8 9.8 0 0 1 18.92965 5.07035A9.8 9.8 0 0 1 21.66701 10.39097A9.8 9.8 0 0 1 21.80000 12.00000Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.974 15.507L4.333 5.828" id="Blade-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13.971 15.497L2.849 15.497" id="Blade-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.04 12L10.453 21.644" id="Blade-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.041 8.493L19.612 18.172" id="Blade-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.974 8.493L21.096 8.493" id="Blade-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.985 12L13.537 2.321" id="Blade-07" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

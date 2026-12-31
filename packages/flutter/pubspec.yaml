@@ -1,7 +1,9 @@
 name: cooper_icons
 description: Cooper Icons for Flutter. Scalable Outline and Bold widgets with adjustable weights, theme colors and semantic labels.
-version: 0.1.0
+version: 0.2.0
 publish_to: none
+repository: https://github.com/BeslanAlaudinov/cooper-icons
+issue_tracker: https://github.com/BeslanAlaudinov/cooper-icons/issues
 environment:
   sdk: ">=3.6.0 <4.0.0"
   flutter: ">=3.27.0"

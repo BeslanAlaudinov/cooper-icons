@@ -17,12 +17,12 @@ final class CooperIconData {
   /// Returns a 24 × 24 SVG. Inline SVGs inherit the current text color.
   String toSvg({
     CooperVariant variant = CooperVariant.outline,
-    double weight = 1.7,
+    double weight = 1.5,
   }) {
     if (variant == CooperVariant.bold && _bold != null) return _bold;
     final step =
-        weight.isFinite ? (weight.clamp(1.4, 2.0) * 20).round() - 28 : 6;
-    if (step == 6) return _outline;
+        weight.isFinite ? (weight.clamp(1.4, 2.0) * 20).round() - 28 : 2;
+    if (step == 2) return _outline;
 
     final radii = _radii?[step];
     if (radii != null) {
@@ -30,10 +30,7 @@ final class CooperIconData {
       return _outline.replaceAllMapped(
           _radius, (_) => ' r="${radii[index++]}"');
     }
-    return _outline.replaceAllMapped(_stroke, (match) {
-      final original = double.parse(match[1]!);
-      final adjusted = (original + (step - 6) / 20).toStringAsFixed(3);
-      return 'stroke-width="$adjusted"';
-    });
+    final width = (step + 28) / 20;
+    return _outline.replaceAll(_stroke, 'stroke-width="$width"');
   }
 }

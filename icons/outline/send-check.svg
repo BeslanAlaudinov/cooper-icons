@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M6.864 7.196L17.329 2.792C19.227 1.99 20.522 1.95 21.167 2.561C21.778 3.205 21.737 4.501 20.936 6.399L16.532 16.864C16.07 17.978 15.512 18.55 14.941 18.633C14.397 18.631 13.814 18.11 13.297 17.023L11.132 12.596L6.705 10.43C5.618 9.914 5.097 9.332 5.094 8.785C5.176 8.218 5.75 7.658 6.864 7.196Z" id="Plane-01" fill="none" stroke="#18181B" stroke-width="1.419" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.134 12.619L16.704 7.049" id="Fold-02" fill="none" stroke="#18181B" stroke-width="1.641" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M2.488 18.178L4.812 20.501L9.273 16.04" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.864 7.196L17.329 2.792C19.227 1.99 20.522 1.95 21.167 2.561C21.778 3.205 21.737 4.501 20.936 6.399L16.532 16.864C16.07 17.978 15.512 18.55 14.941 18.633C14.397 18.631 13.814 18.11 13.297 17.023L11.132 12.596L6.705 10.43C5.618 9.914 5.097 9.332 5.094 8.785C5.176 8.218 5.75 7.658 6.864 7.196Z" id="Plane-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.134 12.619L16.704 7.049" id="Fold-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.488 18.178L4.812 20.501L9.273 16.04" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

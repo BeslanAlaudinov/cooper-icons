@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M5.24 15.09C4.235 14.875 3.45 14.432 2.916 13.787C2.382 13.142 2.1 12.295 2.1 11.27C2.1 10.19 2.472 9.257 3.126 8.547C3.78 7.837 4.715 7.35 5.84 7.16C6.085 5.685 6.777 4.45 7.836 3.584C8.895 2.718 10.32 2.22 12.03 2.22C13.57 2.22 14.91 2.627 15.957 3.376C17.005 4.125 17.76 5.215 18.13 6.58C19.355 6.755 20.297 7.292 20.934 8.056C21.57 8.82 21.9 9.81 21.9 10.89C21.9 12.055 21.617 12.998 21.084 13.703C20.55 14.408 19.765 14.875 18.76 15.09" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 13.59V21.87" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8.42 15.66L15.58 19.8" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.58 15.66L8.42 19.8" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.24 15.09C4.235 14.875 3.45 14.432 2.916 13.787C2.382 13.142 2.1 12.295 2.1 11.27C2.1 10.19 2.472 9.257 3.126 8.547C3.78 7.837 4.715 7.35 5.84 7.16C6.085 5.685 6.777 4.45 7.836 3.584C8.895 2.718 10.32 2.22 12.03 2.22C13.57 2.22 14.91 2.627 15.957 3.376C17.005 4.125 17.76 5.215 18.13 6.58C19.355 6.755 20.297 7.292 20.934 8.056C21.57 8.82 21.9 9.81 21.9 10.89C21.9 12.055 21.617 12.998 21.084 13.703C20.55 14.408 19.765 14.875 18.76 15.09" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 13.59V21.87" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.42 15.66L15.58 19.8" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.58 15.66L8.42 19.8" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

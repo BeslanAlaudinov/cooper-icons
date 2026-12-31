@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M2.13 8.13C7.27 3.58 15.8 3.46 21.87 8.13" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M5.03 11.91Q10.49 7.59 16.41 10.77" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8.14 15.39Q11.33 13.03 14.45 14.58" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M20.29 11.87V15.91" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.13 8.13C7.27 3.58 15.8 3.46 21.87 8.13" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.03 11.91Q10.49 7.59 16.41 10.77" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.14 15.39Q11.33 13.03 14.45 14.58" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.29 11.87V15.91" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="11.9" cy="18.95" r="1.43" id="Circle-05" fill="#18181B"/>
   <circle cx="20.29" cy="19.44" r="1.07" id="Circle-06" fill="#18181B"/>
 </svg>

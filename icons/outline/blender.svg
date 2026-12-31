@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M4.19 4.12H16.03L14.83 15.36H6.18L5.25 6.14Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M5.416 7.79L10.23 7.79" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.53" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M5.764 11.24L8.98 11.24" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.53" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.98 5.79H17.99Q20.23 5.79 19.93 8.08L19.7 9.66Q19.3 12.21 15.34 12.21" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.06 15.36L13.95 15.36Q15.105 15.36 15.76 15.885Q16.415 16.41 16.57 17.46L16.91 19.61Q17.08 20.715 16.602 21.267Q16.125 21.82 15 21.82L6.01 21.82Q4.885 21.82 4.41 21.267Q3.935 20.715 4.11 19.61L4.44 17.46Q4.595 16.41 5.25 15.885Q5.905 15.36 7.06 15.36Z" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8.14 3.2H12.05" id="Lid-06" fill="none" stroke="#18181B" stroke-width="2.290" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4.19 4.12H16.03L14.83 15.36H6.18L5.25 6.14Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.416 7.79L10.23 7.79" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.764 11.24L8.98 11.24" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.98 5.79H17.99Q20.23 5.79 19.93 8.08L19.7 9.66Q19.3 12.21 15.34 12.21" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.06 15.36L13.95 15.36Q15.105 15.36 15.76 15.885Q16.415 16.41 16.57 17.46L16.91 19.61Q17.08 20.715 16.602 21.267Q16.125 21.82 15 21.82L6.01 21.82Q4.885 21.82 4.41 21.267Q3.935 20.715 4.11 19.61L4.44 17.46Q4.595 16.41 5.25 15.885Q5.905 15.36 7.06 15.36Z" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.14 3.2H12.05" id="Lid-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="8.68" cy="18.59" r="0.87" id="Circle-07" fill="#18181B"/>
   <circle cx="12.32" cy="18.59" r="0.87" id="Circle-08" fill="#18181B"/>
 </svg>

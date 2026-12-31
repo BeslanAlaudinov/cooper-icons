@@ -1,5 +1,7 @@
 # Cooper Icons for React
 
+[GitHub](https://github.com/BeslanAlaudinov/cooper-icons) / [Usage guide](https://github.com/BeslanAlaudinov/cooper-icons/blob/main/docs/usage.md) / [Report an issue](https://github.com/BeslanAlaudinov/cooper-icons/issues) / [npm](https://www.npmjs.com/package/@cooper-icons/react)
+
 1,472 SVG icons for React 18 and 19. Each component renders an inline SVG with Outline and Bold variants. No icon font, stylesheet or network request is required.
 
 ## Installation
@@ -34,10 +36,10 @@ Use named ES imports so a production bundler can drop unused icons. An icon ID s
 | `size` | `24` | Width and height as a number or CSS length, e.g. `"1em"`. |
 | `color` | `"currentColor"` | Inherits the surrounding text color by default. |
 | `variant` | `"outline"` | `"outline"` or `"bold"`. |
-| `weight` | `1.7` | Rounded to the nearest 0.05 and clamped to 1.40–2.00. |
+| `weight` | `1.5` | Rounded to the nearest 0.05 and clamped to 1.40–2.00. |
 | `title` | — | Accessible title for a standalone icon. |
 
-Weight adjusts individual line widths relative to the original drawing. Some icons use one drawing for both variants. These stay adjustable in Bold. Other Bold drawings have a fixed weight.
+Outline strokes use the selected width on a 24 × 24 grid. Dot patterns adjust their radii. Some icons use one drawing for both variants. These stay adjustable in Bold. Other Bold drawings have a fixed weight.
 
 SVG attributes such as `className`, `style`, `aria-label` and `data-*` pass through. The ref points to the SVG element. Explicit `width` or `height` overrides the corresponding dimension.
 

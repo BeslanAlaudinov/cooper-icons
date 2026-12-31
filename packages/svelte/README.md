@@ -1,5 +1,7 @@
 # Cooper Icons for Svelte
 
+[GitHub](https://github.com/BeslanAlaudinov/cooper-icons) / [Usage guide](https://github.com/BeslanAlaudinov/cooper-icons/blob/main/docs/usage.md) / [Report an issue](https://github.com/BeslanAlaudinov/cooper-icons/issues) / [npm](https://www.npmjs.com/package/@cooper-icons/svelte)
+
 1,472 Svelte 5 components for inline SVG icons in Outline and Bold. Import the components you use. Each icon includes its own geometry. No network request, icon font or external stylesheet is needed.
 
 ## Installation
@@ -49,10 +51,10 @@ For a faster build, import a single component by its catalog ID. This lets the S
 | `size` | `24` | Width and height as a number or CSS length, e.g. `"1em"`. |
 | `color` | `"currentColor"` | Inherits the surrounding text color by default. |
 | `variant` | `"outline"` | `"outline"` or `"bold"`. |
-| `weight` | `1.7` | Rounded to the nearest 0.05 and clamped to 1.40–2.00. |
+| `weight` | `1.5` | Rounded to the nearest 0.05 and clamped to 1.40–2.00. |
 | `title` | — | Accessible title for a standalone icon. |
 
-Weight adjusts individual lines relative to the original drawing. Icons with a single drawing stay adjustable in both variants. Distinct Bold drawings have fixed weight.
+Outline strokes use the selected width on a 24 × 24 grid. Dot patterns adjust their radii. Icons with a single drawing stay adjustable in both variants. Distinct Bold drawings have fixed weight.
 
 SVG attributes such as `class`, `style`, `aria-label`, `data-*` and event handlers pass through. Explicit `width` or `height` overrides the corresponding dimension.
 

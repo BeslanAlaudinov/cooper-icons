@@ -31,7 +31,7 @@ def iter_icons():
     """Yield the ID, export name, Outline, optional Bold and optional dot radii."""
     if not __debug__:
         raise RuntimeError("Run the build without -O to validate SVG attributes.")
-    if [int(w * 100) for w in WEIGHTS] != list(range(140, 201, 5)) or DEFAULT != WEIGHTS[6]:
+    if [int(w * 100) for w in WEIGHTS] != list(range(140, 201, 5)) or DEFAULT != WEIGHTS[2]:
         raise ValueError("Update the framework weight scale to match the catalog.")
     names = set()
     for slug, entry in json.loads(CATALOG.read_bytes()).items():

@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M15.91 8.06V13.47C15.91 17.91 21.86 16.86 21.86 11.78C21.86 6.11 17.73 2.26 12.08 2.26C6.39 2.26 2.14 6.39 2.14 12C2.14 17.65 6.4 21.74 12.12 21.74C14.68 21.74 16.41 21.14 17.9 20.1" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.73" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="11.93" cy="12" r="3.98" id="Ring-02" fill="none" stroke="#18181B" stroke-width="1.73" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.91 8.06V13.47C15.91 17.91 21.86 16.86 21.86 11.78C21.86 6.11 17.73 2.26 12.08 2.26C6.39 2.26 2.14 6.39 2.14 12C2.14 17.65 6.4 21.74 12.12 21.74C14.68 21.74 16.41 21.14 17.9 20.1" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="11.93" cy="12" r="3.98" id="Ring-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

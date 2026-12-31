@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M5.38 9.74Q6.09 7.28 8.14 8.79Q12.3 11.85 15.27 15.83Q16.77 17.84 14.34 18.58L4.52 21.56Q1.44 22.49 2.35 19.41Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M4.873 11.792Q6.572 16.072 12.306 18.988" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.184 17.297Q4.293 19.426 6.44 20.782" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.28 6.6Q12.89 4.5 11.91 2.06" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.52 8.56Q15.41 6.18 17.77 6.18Q20.04 6.18 19.88 3.99" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M17.88 12.11Q20.06 11.07 21.88 12.42" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.38 9.74Q6.09 7.28 8.14 8.79Q12.3 11.85 15.27 15.83Q16.77 17.84 14.34 18.58L4.52 21.56Q1.44 22.49 2.35 19.41Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4.873 11.792Q6.572 16.072 12.306 18.988" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.184 17.297Q4.293 19.426 6.44 20.782" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.28 6.6Q12.89 4.5 11.91 2.06" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.52 8.56Q15.41 6.18 17.77 6.18Q20.04 6.18 19.88 3.99" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.88 12.11Q20.06 11.07 21.88 12.42" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="6.41" cy="3.94" r="1.17" id="Circle-07" fill="#18181B"/>
   <circle cx="16.08" cy="2.94" r="1.02" id="Circle-08" fill="#18181B"/>
   <circle cx="20.64" cy="17.35" r="1.25" id="Circle-09" fill="#18181B"/>

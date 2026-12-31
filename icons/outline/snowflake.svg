@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M11.99 22.03L12.005 1.97" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.686" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.37 3.26L9.561 3.441L9.683 3.557L10.172 4.028L10.974 4.779Q11.431 5.207 11.723 5.476L12 5.704Q12.107 5.641 12.766 5.085Q12.979 4.802 14.642 3.232" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.667" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.304 17.015L20.646 6.97" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.673" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M18.245 5.332L17.639 7.929L17.435 8.832C17.434 8.833 17.434 8.834 17.434 8.836C17.436 8.841 17.446 8.847 17.46 8.853C17.528 8.887 17.669 8.937 17.882 9.004L20.847 9.882" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.736" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.305 6.985L20.662 17.015" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.686" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M20.875 14.112L17.854 15.008L17.794 15.02L17.423 15.168C17.441 15.171 17.396 15.191 17.423 15.175C17.426 15.226 17.442 15.318 17.472 15.45C17.484 15.505 17.498 15.566 17.514 15.634L18.259 18.654" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.707" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M14.63 20.73L13.459 19.6L12.71 18.877L12.192 18.412L12 18.229L11.987 18.238L11.905 18.324L11.823 18.405L11.318 18.905L9.35 20.702" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.599" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M5.755 18.643L6.348 16.074L6.563 15.087L6.456 15.056L6.09 14.971L3.139 14.087" id="Line-08" fill="none" stroke="#18181B" stroke-width="1.737" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3.125 9.913L6.09 9.029L6.16 9.005L6.591 8.857L6.588 8.866L6.561 8.752L6.362 7.932L5.755 5.385" id="Line-09" fill="none" stroke="#18181B" stroke-width="1.734" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.99 22.03L12.005 1.97" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.37 3.26L9.561 3.441L9.683 3.557L10.172 4.028L10.974 4.779Q11.431 5.207 11.723 5.476L12 5.704Q12.107 5.641 12.766 5.085Q12.979 4.802 14.642 3.232" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.304 17.015L20.646 6.97" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.245 5.332L17.639 7.929L17.435 8.832C17.434 8.833 17.434 8.834 17.434 8.836C17.436 8.841 17.446 8.847 17.46 8.853C17.528 8.887 17.669 8.937 17.882 9.004L20.847 9.882" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.305 6.985L20.662 17.015" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.875 14.112L17.854 15.008L17.794 15.02L17.423 15.168C17.441 15.171 17.396 15.191 17.423 15.175C17.426 15.226 17.442 15.318 17.472 15.45C17.484 15.505 17.498 15.566 17.514 15.634L18.259 18.654" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.63 20.73L13.459 19.6L12.71 18.877L12.192 18.412L12 18.229L11.987 18.238L11.905 18.324L11.823 18.405L11.318 18.905L9.35 20.702" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.755 18.643L6.348 16.074L6.563 15.087L6.456 15.056L6.09 14.971L3.139 14.087" id="Line-08" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3.125 9.913L6.09 9.029L6.16 9.005L6.591 8.857L6.588 8.866L6.561 8.752L6.362 7.932L5.755 5.385" id="Line-09" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

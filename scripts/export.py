@@ -11,13 +11,13 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "packages/core/catalog.json"
 STYLES = ("outline", "bold")
 WEIGHTS = tuple(Decimal(i) / 100 for i in range(140, 201, 5))
-DEFAULT = Decimal("1.70")
+DEFAULT = Decimal("1.50")
 NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", NS)
 
 
 def render(name, entry, style, *, weight=DEFAULT, size=24, color="currentColor"):
-    """Keep local differences in stroke width, including shared drawings."""
+    """Apply the requested width to editable lines. Keep distinct Bold artwork intact."""
     drawing = ET.parse(ROOT / "icons" / style / f"{name}.svg").getroot()
     drawing.set("width", str(size))
     drawing.set("height", str(size))
@@ -30,8 +30,7 @@ def render(name, entry, style, *, weight=DEFAULT, size=24, color="currentColor")
             if layer.get(key) == "#18181B":
                 layer.set(key, color)
         if adjustable and "stroke-width" in layer.attrib:
-            width = Decimal(layer.get("stroke-width")) + weight - DEFAULT
-            layer.set("stroke-width", format(width.normalize(), "f"))
+            layer.set("stroke-width", format(weight.normalize(), "f"))
         if adjustable and radii:
             layer.set("r", str(radii[i]))
     return ET.tostring(drawing, encoding="unicode")
@@ -44,7 +43,7 @@ def main():
     parser.add_argument("--size", type=int, default=24, help="Positive size in pixels")
     parser.add_argument("--color", default="currentColor", help="currentColor or #RRGGBB")
     parser.add_argument("--weight", type=Decimal, default=DEFAULT,
-                        help="1.40 to 2.00 in 0.05 steps (default 1.70)")
+                        help="1.40 to 2.00 in 0.05 steps (default 1.50)")
     args = parser.parse_args()
     entry = json.loads(CATALOG.read_bytes()).get(args.name)
     if entry is None:

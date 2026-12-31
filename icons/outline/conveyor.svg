@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M8.71 3.01H15.29C16.925 3.01 17.4 3.485 17.4 5.12V9.81C17.4 11.445 16.925 11.92 15.29 11.92H8.71C7.075 11.92 6.6 11.445 6.6 9.81V5.12C6.6 3.485 7.075 3.01 8.71 3.01Z" id="Frame-01" fill="none" stroke="#18181B" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12 3.32V5.73" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M5.2 15.665H18.8A2.805 2.805 0 0 1 18.8 21.275H5.2A2.805 2.805 0 0 1 5.2 15.665Z" id="Belt-03" fill="none" stroke="#18181B" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.71 3.01H15.29C16.925 3.01 17.4 3.485 17.4 5.12V9.81C17.4 11.445 16.925 11.92 15.29 11.92H8.71C7.075 11.92 6.6 11.445 6.6 9.81V5.12C6.6 3.485 7.075 3.01 8.71 3.01Z" id="Frame-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 3.32V5.73" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.2 15.665H18.8A2.805 2.805 0 0 1 18.8 21.275H5.2A2.805 2.805 0 0 1 5.2 15.665Z" id="Belt-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="6.14" cy="18.47" r="1.02" id="Circle-04" fill="#18181B"/>
   <circle cx="12" cy="18.47" r="1.02" id="Circle-05" fill="#18181B"/>
   <circle cx="17.86" cy="18.47" r="1.02" id="Circle-06" fill="#18181B"/>

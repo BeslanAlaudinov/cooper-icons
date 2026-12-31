@@ -1,3 +1,7 @@
+// Cooper only needs native SVG primitives. Fail if a rendering path loads CSS parsers.
+jest.mock("css-select", () => { throw new Error("Unexpected CSS selector dependency") }, {virtual: true})
+jest.mock("react-native-svg/css", () => { throw new Error("Unexpected SVG CSS entry point") }, {virtual: true})
+
 const React = require("react")
 const { act, create } = require("react-test-renderer")
 const { Svg, Circle, Path } = require("react-native-svg")
@@ -19,6 +23,7 @@ test("native SVG forwards refs, labels, styles, state and colors", async () => {
   const svg = () => tree.root.findByType(Svg).props
   expect(svg()).toMatchObject({ width: 24, height: 24, accessible: false, testID: "saved" })
   expect(tree.root.findAllByType(Path)[0].props.stroke).toBe("#18181B")
+  expect(tree.root.findAllByType(Path)[0].props.strokeWidth).toBe(1.5)
   await act(() => {
     tree.update(React.createElement(icons.Bookmark, {
       title: "Saved", color: "#fc5028", variant: "bold", size: 20,

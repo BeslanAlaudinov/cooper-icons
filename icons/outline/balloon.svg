@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M12 2.08C14.27 2.08 16.103 2.812 17.368 4.051C18.633 5.29 19.33 7.035 19.33 9.06C19.33 10.99 18.452 13.018 17.097 14.563C15.742 16.108 13.91 17.17 12 17.17C10.09 17.17 8.258 16.108 6.903 14.563C5.548 13.018 4.67 10.99 4.67 9.06C4.67 7.035 5.368 5.29 6.633 4.051C7.898 2.812 9.73 2.08 12 2.08Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.485 17.819Q11.426 18.175 11.563 18.536Q11.699 18.896 12.03 19.26Q12.59 19.895 12.562 20.558Q12.535 21.22 11.92 21.91" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M10.62 18.05H13.38" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8.21 8.39Q8.425 7.4 9.043 6.788Q9.66 6.175 10.68 5.94" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 2.08C14.27 2.08 16.103 2.812 17.368 4.051C18.633 5.29 19.33 7.035 19.33 9.06C19.33 10.99 18.452 13.018 17.097 14.563C15.742 16.108 13.91 17.17 12 17.17C10.09 17.17 8.258 16.108 6.903 14.563C5.548 13.018 4.67 10.99 4.67 9.06C4.67 7.035 5.368 5.29 6.633 4.051C7.898 2.812 9.73 2.08 12 2.08Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.485 17.819Q11.426 18.175 11.563 18.536Q11.699 18.896 12.03 19.26Q12.59 19.895 12.562 20.558Q12.535 21.22 11.92 21.91" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.62 18.05H13.38" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.21 8.39Q8.425 7.4 9.043 6.788Q9.66 6.175 10.68 5.94" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

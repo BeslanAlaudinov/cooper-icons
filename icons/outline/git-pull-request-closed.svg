@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M5.11 7.58L5.11 16.42" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M18.89 16.42L18.89 11.5" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.81 2.44L21.97 8.6" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M21.97 2.44L15.81 8.6" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="5.11" cy="5.04" r="2.54" id="Ring-05" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.65 18.96C7.65 19.294 7.584 19.624 7.457 19.932C7.329 20.24 7.142 20.52 6.906 20.756C6.67 20.992 6.39 21.179 6.082 21.307C5.774 21.434 5.444 21.5 5.11 21.5C4.776 21.5 4.446 21.434 4.138 21.307C3.83 21.179 3.55 20.992 3.314 20.756C3.078 20.52 2.891 20.24 2.763 19.932C2.636 19.624 2.57 19.294 2.57 18.96C2.57 18.626 2.636 18.296 2.763 17.988C2.891 17.68 3.078 17.4 3.314 17.164C3.55 16.928 3.83 16.741 4.138 16.613C4.446 16.486 4.776 16.42 5.11 16.42C5.444 16.42 5.774 16.486 6.082 16.613C6.39 16.741 6.67 16.928 6.906 17.164C7.142 17.4 7.329 17.68 7.457 17.988C7.584 18.296 7.65 18.626 7.65 18.96Z" id="Ring-06" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="18.89" cy="18.96" r="2.54" id="Ring-07" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.11 7.58L5.11 16.42" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.89 16.42L18.89 11.5" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.81 2.44L21.97 8.6" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.97 2.44L15.81 8.6" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="5.11" cy="5.04" r="2.54" id="Ring-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.65 18.96C7.65 19.294 7.584 19.624 7.457 19.932C7.329 20.24 7.142 20.52 6.906 20.756C6.67 20.992 6.39 21.179 6.082 21.307C5.774 21.434 5.444 21.5 5.11 21.5C4.776 21.5 4.446 21.434 4.138 21.307C3.83 21.179 3.55 20.992 3.314 20.756C3.078 20.52 2.891 20.24 2.763 19.932C2.636 19.624 2.57 19.294 2.57 18.96C2.57 18.626 2.636 18.296 2.763 17.988C2.891 17.68 3.078 17.4 3.314 17.164C3.55 16.928 3.83 16.741 4.138 16.613C4.446 16.486 4.776 16.42 5.11 16.42C5.444 16.42 5.774 16.486 6.082 16.613C6.39 16.741 6.67 16.928 6.906 17.164C7.142 17.4 7.329 17.68 7.457 17.988C7.584 18.296 7.65 18.626 7.65 18.96Z" id="Ring-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18.89" cy="18.96" r="2.54" id="Ring-07" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -9,6 +9,8 @@ void main() {
   test('weight limits, dot sizes and shared shapes', () {
     const home = CooperIcons.home;
     const dots = CooperIcons.gridDots;
+    expect(home.toSvg(), home.toSvg(weight: 1.5));
+    expect('stroke-width="1.5"'.allMatches(CooperIcons.bank.toSvg()).length, 5);
     expect(home.toSvg(weight: 0), home.toSvg(weight: 1.4));
     expect(home.toSvg(weight: 5), home.toSvg(weight: 2));
     expect(home.toSvg(weight: double.nan), home.toSvg());

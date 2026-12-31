@@ -24,7 +24,7 @@ def build():
     icons = dist / "icons"
     icons.mkdir(parents=True, exist_ok=True)
     names = set()
-    (dist / "_Icon.svelte").write_bytes((HERE / "Icon.svelte").read_bytes())
+    (dist / "_Icon.svelte").write_text((HERE / "Icon.svelte").read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
     (HERE / "LICENSE").write_bytes((ROOT / "LICENSE").read_bytes())
     exports = []
     types = [(HERE / "types.d.ts").read_text(encoding="utf-8")]

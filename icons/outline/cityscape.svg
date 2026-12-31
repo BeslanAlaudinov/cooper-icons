@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M7.72 21.265L7.72 6.915C7.72 5.987 7.779 5.232 7.926 4.622C8.073 4.011 8.308 3.544 8.659 3.194C9.01 2.843 9.476 2.609 10.087 2.462C10.697 2.314 11.452 2.255 12.38 2.255L12.72 2.255C13.648 2.255 14.402 2.314 15.013 2.462C15.624 2.609 16.09 2.843 16.441 3.194C16.792 3.544 17.026 4.011 17.173 4.622C17.32 5.232 17.38 5.987 17.38 6.915L17.38 21.265" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M2.19 21.24L2.19 12.11Q2.19 10.415 3.035 9.568Q3.88 8.72 5.57 8.72L7.72 8.72" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M21.81 21.24L21.81 14.47Q21.81 12.89 21.02 12.1Q20.23 11.31 18.65 11.31L17.38 11.31" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M1.935 21.24H22.065" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.77" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.275 7.07L13.805 7.07" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.295 11.24L13.825 11.24" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.275 15.41L13.805 15.41" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.72 21.265L7.72 6.915C7.72 5.987 7.779 5.232 7.926 4.622C8.073 4.011 8.308 3.544 8.659 3.194C9.01 2.843 9.476 2.609 10.087 2.462C10.697 2.314 11.452 2.255 12.38 2.255L12.72 2.255C13.648 2.255 14.402 2.314 15.013 2.462C15.624 2.609 16.09 2.843 16.441 3.194C16.792 3.544 17.026 4.011 17.173 4.622C17.32 5.232 17.38 5.987 17.38 6.915L17.38 21.265" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M2.19 21.24L2.19 12.11Q2.19 10.415 3.035 9.568Q3.88 8.72 5.57 8.72L7.72 8.72" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M21.81 21.24L21.81 14.47Q21.81 12.89 21.02 12.1Q20.23 11.31 18.65 11.31L17.38 11.31" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M1.935 21.24H22.065" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.275 7.07L13.805 7.07" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.295 11.24L13.825 11.24" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.275 15.41L13.805 15.41" id="Line-07" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

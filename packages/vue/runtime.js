@@ -1,19 +1,19 @@
 // The generated module imports h from Vue.
 function createIcon(name, outline, bold, radii) {
   function Icon({
-    size = 24, color = "currentColor", variant = "outline", weight = 1.7, title
+    size = 24, color = "currentColor", variant = "outline", weight = 1.5, title
   }, { attrs }) {
     const fixed = variant === "bold" && bold !== null
     // Static Vue template attributes arrive as strings.
     const value = typeof weight === "string" && weight.trim() ? Number(weight) : weight
     const slot = fixed || !Number.isFinite(value)
-      ? 6
+      ? 2
       : Math.max(0, Math.min(12, Math.round(value * 20) - 28))
     const elements = (fixed ? bold : outline).map(([tag, source], i) => {
       const layer = { ...source }
       if (layer.stroke) {
         layer.stroke = color
-        layer["stroke-width"] = (Math.round(source["stroke-width"] * 1000) + (slot - 6) * 50) / 1000
+        if (!fixed) layer["stroke-width"] = (28 + slot) / 20
       } else {
         layer.fill = color
       }

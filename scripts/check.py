@@ -56,6 +56,25 @@ def signature(drawing):
                  for node in drawing)
 
 
+def check_versions():
+    versions = set()
+    for package in ("react", "vue", "svelte", "react-native", "flutter"):
+        folder = ROOT / "packages" / package
+        if package == "flutter":
+            spec = (folder / "pubspec.yaml").read_text(encoding="utf-8")
+            version = re.search(r"^version: (\S+)", spec, re.M)[1]
+        else:
+            manifest = json.loads((folder / "package.json").read_bytes())
+            assert manifest["name"] == f"@cooper-icons/{package}"
+            version = manifest["version"]
+            lock = json.loads((folder / "package-lock.json").read_bytes())
+            assert version == lock["version"] == lock["packages"][""]["version"], package
+        versions.add(version)
+        readme = (folder / "README.md").read_text(encoding="utf-8")
+        assert f"| `weight` | `{float(DEFAULT)}` |" in readme, package
+    assert len(versions) == 1, versions
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run checks without -O.")
@@ -64,6 +83,10 @@ def main():
     slug = re.compile("[a-z][a-z0-9]*(-[a-z0-9]+)*")
     categories = {entry["category"] for entry in entries.values()}
     assert all(slug.fullmatch(key) for key in categories)
+    check_versions()
+    assert DEFAULT == Decimal("1.50")
+    labels = [entry["name"] for entry in entries.values()]
+    assert len(set(labels)) == len(labels) and all(t and t == t.strip() for t in labels)
     seen = {style: {} for style in STYLES}
     for style in STYLES:
         names = {path.name for path in (ROOT / "icons" / style).iterdir()}
@@ -71,7 +94,7 @@ def main():
         assert names == expected, (style, names ^ expected)
     for name, entry in entries.items():
         assert slug.fullmatch(name) and type(entry["shared"]) is bool, name
-        assert entry.keys() <= {"category", "keywords", "shared", "alsoIn", "variantOf", "radii"}, name
+        assert entry.keys() <= {"name", "category", "keywords", "shared", "alsoIn", "variantOf", "radii"}, name
         assert set(entry.get("alsoIn", [])) <= categories - {entry["category"]}, name
         if "variantOf" in entry:
             assert entry["variantOf"] in entries and entry["variantOf"] != name, name
@@ -80,6 +103,10 @@ def main():
         shapes = []
         for style in STYLES:
             drawing = check_svg(ROOT / "icons" / style / f"{name}.svg")
+            if style == "outline" or entry["shared"]:
+                widths = [Decimal(layer.get("stroke-width")) for layer in drawing if "stroke" in layer.attrib]
+                assert widths or "radii" in entry, name
+                assert all(w == DEFAULT for w in widths), name
             shape = signature(drawing)
             assert shape not in seen[style], (name, style, seen[style].get(shape))
             seen[style][shape] = name
@@ -93,7 +120,7 @@ def main():
             assert table[f"{DEFAULT:.2f}"] == [float(node.attrib["r"]) for node in drawing], name
         for weight in (WEIGHTS[0], WEIGHTS[-1]):
             svg = ET.fromstring(render(name, entry, "outline", weight=weight))
-            assert all("id" not in node.attrib and Decimal(node.get("stroke-width", "1")) > 0
+            assert all("id" not in node.attrib and Decimal(node.get("stroke-width", str(weight))) == weight
                        for node in svg), name
     print(f"Checked {len(entries)} icons in {len(categories)} categories and both styles.")
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M6.486 2.993C6.566 2.914 6.726 2.893 6.945 2.824Q7.809 2.554 9.056 2.45Q10.303 2.345 12 2.35Q13.672 2.345 14.908 2.446Q16.143 2.547 17.004 2.808Q17.866 3.068 18.416 3.542Q18.966 4.016 19.269 4.759Q19.571 5.501 19.688 6.565Q19.805 7.63 19.8 9.07L19.8 15.627C19.8 15.947 19.91 16.196 19.8 16.307" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M18.154 21.647C18.08 21.72 17.913 21.624 17.711 21.559Q17.223 21.398 16.578 20.971Q15.932 20.544 15.03 19.875C14.282 19.328 13.756 18.959 13.301 18.727C12.846 18.495 12.463 18.4 12 18.4C11.537 18.4 11.154 18.495 10.699 18.727C10.244 18.959 9.718 19.328 8.97 19.875Q7.822 20.734 7.071 21.19Q6.32 21.646 5.76 21.65Q4.957 21.665 4.577 20.897Q4.196 20.129 4.2 18.4L4.2 9.07Q4.2 8.71 4.206 8.374C4.212 8.066 4.12 7.826 4.226 7.719" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M11.42 7.26L14.33 7.26" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M2.21 2.21L21.79 21.79" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.79" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.57 2.98C7.67 2.47 9.32 2.35 12 2.35C18.71 2.35 19.8 3.29 19.8 9.07V16.2" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.04 21.63C17.3 21.52 16.44 20.91 15.03 19.875C13.535 18.78 12.925 18.4 12 18.4C11.075 18.4 10.465 18.78 8.97 19.875C7.415 21.015 6.53 21.65 5.76 21.65C4.685 21.65 4.2 20.725 4.2 18.4V9.07Q4.2 8.38 4.22 7.81" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.42 7.26L14.33 7.26" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.21 2.21L21.79 21.79" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

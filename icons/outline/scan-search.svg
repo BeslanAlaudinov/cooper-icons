@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M2.18 8.04L2.18 7.36C2.18 3.786 3.786 2.18 7.36 2.18L8.035 2.18" id="Bracket-01" fill="none" stroke="#18181B" stroke-width="1.736" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.96 2.18L16.652 2.18C20.214 2.18 21.82 3.786 21.825 7.36L21.823 7.625L21.82 8.04" id="Bracket-02" fill="none" stroke="#18181B" stroke-width="1.737" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M21.82 15.96L21.82 16.64C21.82 20.214 20.214 21.82 16.64 21.82L15.948 21.825" id="Bracket-03" fill="none" stroke="#18181B" stroke-width="1.740" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8.04 21.82L7.354 21.82C3.774 21.82 2.18 20.214 2.18 16.64L2.183 16.3L2.186 15.96" id="Bracket-04" fill="none" stroke="#18181B" stroke-width="1.737" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.37 11.04A4.33 4.33 0 0 1 11.04 15.37A4.33 4.33 0 0 1 6.71 11.04A4.33 4.33 0 0 1 11.04 6.71A4.33 4.33 0 0 1 15.37 11.04Z" id="Lens-05" fill="none" stroke="#18181B" stroke-width="1.702" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M14.402 14.417L17.55 17.55" id="Handle-06" fill="none" stroke="#18181B" stroke-width="1.794" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.18 8.04L2.18 7.36C2.18 3.786 3.786 2.18 7.36 2.18L8.035 2.18" id="Bracket-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.96 2.18L16.652 2.18C20.214 2.18 21.82 3.786 21.825 7.36L21.823 7.625L21.82 8.04" id="Bracket-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.82 15.96L21.82 16.64C21.82 20.214 20.214 21.82 16.64 21.82L15.948 21.825" id="Bracket-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.04 21.82L7.354 21.82C3.774 21.82 2.18 20.214 2.18 16.64L2.183 16.3L2.186 15.96" id="Bracket-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.37 11.04A4.33 4.33 0 0 1 11.04 15.37A4.33 4.33 0 0 1 6.71 11.04A4.33 4.33 0 0 1 11.04 6.71A4.33 4.33 0 0 1 15.37 11.04Z" id="Lens-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.402 14.417L17.55 17.55" id="Handle-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

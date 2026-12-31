@@ -12,7 +12,7 @@ class CooperIcon extends StatelessWidget {
     this.variant = CooperVariant.outline,
     this.size,
     this.color,
-    this.weight = 1.7,
+    this.weight = 1.5,
     this.semanticLabel,
   }) : assert(size == null || size >= 0);
 

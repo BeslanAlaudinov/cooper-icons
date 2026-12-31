@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M5.044 10.02C6.003 5.032 13.015 7.269 14.792 3.006Q15.356 1.683 16.465 2.775Q18.702 5.043 17.743 8.214Q18.618 8.77 19.097 10.02L5.044 10.02Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8.42 10.32L15.58 10.32C18.73 10.32 20.08 11.67 20.08 14.82L20.08 16.82C20.08 19.97 18.73 21.32 15.58 21.32L8.42 21.32C5.27 21.32 3.92 19.97 3.92 16.82L3.92 14.82C3.92 11.67 5.27 10.32 8.42 10.32Z" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.36 16.14L14.64 16.14" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.044 10.02C6.003 5.032 13.015 7.269 14.792 3.006Q15.356 1.683 16.465 2.775Q18.702 5.043 17.743 8.214Q18.618 8.77 19.097 10.02L5.044 10.02Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.42 10.32L15.58 10.32C18.73 10.32 20.08 11.67 20.08 14.82L20.08 16.82C20.08 19.97 18.73 21.32 15.58 21.32L8.42 21.32C5.27 21.32 3.92 19.97 3.92 16.82L3.92 14.82C3.92 11.67 5.27 10.32 8.42 10.32Z" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.36 16.14L14.64 16.14" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <circle cx="9.18" cy="6.855" r="3.62" id="Ring-01" fill="none" stroke="#18181B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.18 13.775Q12.697 13.775 14.72 15.207Q16.544 16.499 16.544 18.566Q16.544 19.244 16.285 19.608Q16.013 19.991 15.314 20.238Q13.771 20.784 9.18 20.784Q4.589 20.784 3.046 20.238Q2.347 19.991 2.075 19.608Q1.816 19.244 1.816 18.566Q1.816 16.499 3.64 15.207Q5.663 13.775 9.18 13.775Z" id="Shoulders-02" fill="none" stroke="#18181B" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16.07 6.07L21.83 6.07" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16.07 10.77L21.83 10.77" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="9.18" cy="6.855" r="3.62" id="Ring-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.18 13.775Q12.697 13.775 14.72 15.207Q16.544 16.499 16.544 18.566Q16.544 19.244 16.285 19.608Q16.013 19.991 15.314 20.238Q13.771 20.784 9.18 20.784Q4.589 20.784 3.046 20.238Q2.347 19.991 2.075 19.608Q1.816 19.244 1.816 18.566Q1.816 16.499 3.64 15.207Q5.663 13.775 9.18 13.775Z" id="Shoulders-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.07 6.07L21.83 6.07" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.07 10.77L21.83 10.77" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="17.81" cy="6.07" r="1.58" id="Circle-05" fill="#18181B"/>
   <circle cx="20.09" cy="10.77" r="1.58" id="Circle-06" fill="#18181B"/>
 </svg>

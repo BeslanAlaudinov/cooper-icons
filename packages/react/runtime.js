@@ -1,20 +1,19 @@
 // The build supplies createElement and forwardRef for each module format.
 function createIcon(name, outline, bold, radii) {
   const Icon = forwardRef(function CooperIcon({
-    size = 24, color = "currentColor", variant = "outline", weight = 1.7,
+    size = 24, color = "currentColor", variant = "outline", weight = 1.5,
     title, ...props
   }, ref) {
     const fixed = variant === "bold" && bold !== null
     const slot = fixed || !Number.isFinite(weight)
-      ? 6
+      ? 2
       : Math.max(0, Math.min(12, Math.round(weight * 20) - 28))
     const layers = fixed ? bold : outline
     const elements = layers.map(([tag, source], i) => {
       const attrs = { ...source, key: i }
       if (attrs.stroke) {
         attrs.stroke = color
-        // Preserve the artwork's individual line widths to a thousandth of a unit.
-        attrs.strokeWidth = (Math.round(source.strokeWidth * 1000) + (slot - 6) * 50) / 1000
+        if (!fixed) attrs.strokeWidth = (28 + slot) / 20
       } else {
         attrs.fill = color
       }

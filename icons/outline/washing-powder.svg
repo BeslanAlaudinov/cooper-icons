@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M4.653 7.441L6.587 3.897Q7.35 2.506 9.163 2.506L17.069 2.506Q19.486 2.506 19.486 4.997L19.486 15.666C19.486 20.225 18.417 21.494 14.046 21.494L9.954 21.494C5.583 21.494 4.42 20.225 4.42 15.666L4.42 8.804Q4.42 7.864 4.653 7.441Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M5.05 6.95L19.3 6.95" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.74 14.95C7.74 13.647 8.797 12.59 10.1 12.59C11.403 12.59 12.46 13.647 12.46 14.95C12.46 16.253 11.403 17.31 10.1 17.31C8.797 17.31 7.74 16.253 7.74 14.95Z" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4.653 7.441L6.587 3.897Q7.35 2.506 9.163 2.506L17.069 2.506Q19.486 2.506 19.486 4.997L19.486 15.666C19.486 20.225 18.417 21.494 14.046 21.494L9.954 21.494C5.583 21.494 4.42 20.225 4.42 15.666L4.42 8.804Q4.42 7.864 4.653 7.441Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.05 6.95L19.3 6.95" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.74 14.95C7.74 13.647 8.797 12.59 10.1 12.59C11.403 12.59 12.46 13.647 12.46 14.95C12.46 16.253 11.403 17.31 10.1 17.31C8.797 17.31 7.74 16.253 7.74 14.95Z" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M13.2 11.6C13.2 10.882 13.782 10.3 14.5 10.3C15.218 10.3 15.8 10.882 15.8 11.6C15.8 12.318 15.218 12.9 14.5 12.9C13.782 12.9 13.2 12.318 13.2 11.6Z" id="Shape-01" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
   <path d="M14.6 16.75C14.6 16.225 15.025 15.8 15.55 15.8C16.075 15.8 16.5 16.225 16.5 16.75C16.5 17.275 16.075 17.7 15.55 17.7C15.025 17.7 14.6 17.275 14.6 16.75Z" id="Shape-02" fill="#18181B" fill-rule="evenodd" clip-rule="evenodd"/>
 </svg>

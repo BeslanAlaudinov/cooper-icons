@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M7.94 8.65L10.12 4.86Q12 1.6 13.88 4.86L16.06 8.63" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M12.34 7.87L16.21 8.9L17.24 5.03" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M17.944 11.914L20.137 15.697Q22.02 18.955 18.257 18.953L13.902 18.956" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16.42 16.114L13.593 18.951L16.429 21.778" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M10.116 18.946L5.743 18.953Q1.98 18.955 3.863 15.697L6.038 11.924" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M7.24 15.526L6.197 11.659L2.331 12.702" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.94 8.65L10.12 4.86Q12 1.6 13.88 4.86L16.06 8.63" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12.34 7.87L16.21 8.9L17.24 5.03" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.944 11.914L20.137 15.697Q22.02 18.955 18.257 18.953L13.902 18.956" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.42 16.114L13.593 18.951L16.429 21.778" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.116 18.946L5.743 18.953Q1.98 18.955 3.863 15.697L6.038 11.924" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.24 15.526L6.197 11.659L2.331 12.702" id="Line-06" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M11.72 21.51C10.35 21.51 9.076 21.261 7.935 20.8C6.794 20.338 5.786 19.666 4.95 18.819C4.114 17.972 3.449 16.951 2.993 15.794C2.537 14.636 2.29 13.342 2.29 11.95C2.29 10.565 2.552 9.269 3.031 8.103C3.51 6.938 4.206 5.904 5.075 5.042C5.944 4.181 6.985 3.493 8.154 3.02C9.323 2.547 10.62 2.29 12 2.29C13.4 2.29 14.694 2.539 15.848 2.997C17.003 3.455 18.016 4.123 18.855 4.961C19.694 5.799 20.358 6.808 20.812 7.947C21.266 9.087 21.51 10.358 21.51 11.72" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.31 6.54V11.58L14.07 13.24" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15.93 18.86H21.79" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M18.86 15.93V21.79" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.72 21.51C10.35 21.51 9.076 21.261 7.935 20.8C6.794 20.338 5.786 19.666 4.95 18.819C4.114 17.972 3.449 16.951 2.993 15.794C2.537 14.636 2.29 13.342 2.29 11.95C2.29 10.565 2.552 9.269 3.031 8.103C3.51 6.938 4.206 5.904 5.075 5.042C5.944 4.181 6.985 3.493 8.154 3.02C9.323 2.547 10.62 2.29 12 2.29C13.4 2.29 14.694 2.539 15.848 2.997C17.003 3.455 18.016 4.123 18.855 4.961C19.694 5.799 20.358 6.808 20.812 7.947C21.266 9.087 21.51 10.358 21.51 11.72" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.31 6.54V11.58L14.07 13.24" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.93 18.86H21.79" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.86 15.93V21.79" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

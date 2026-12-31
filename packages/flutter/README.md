@@ -1,10 +1,12 @@
 # Cooper Icons for Flutter
 
+[GitHub](https://github.com/BeslanAlaudinov/cooper-icons) / [Usage guide](https://github.com/BeslanAlaudinov/cooper-icons/blob/main/docs/usage.md) / [Report an issue](https://github.com/BeslanAlaudinov/cooper-icons/issues)
+
 1,472 icons with Outline and Bold variants, adjustable weights and support for Flutter's IconTheme.
 
 ## Install the local preview
 
-Extract `cooper_icons-0.1.0.tar.gz` into `vendor/cooper_icons` in your app. Add the package to your existing `dependencies` in `pubspec.yaml`.
+In the repository root, run `python -B packages/flutter/build.py --pack`. In `packages/flutter`, extract `cooper_icons-0.2.0.tar.gz` into `vendor/cooper_icons` in your app. Add the package to your existing `dependencies` in `pubspec.yaml`.
 
 ```yaml
 dependencies:
@@ -41,10 +43,10 @@ Use lower camel case for IDs. For example, `arrow-right` becomes `CooperIcons.ar
 | `size` | IconTheme | Width and height in logical pixels. |
 | `color` | IconTheme | Flutter Color for the drawing. |
 | `variant` | `CooperVariant.outline` | Select `CooperVariant.bold` for Bold. |
-| `weight` | `1.7` | Rounded to the nearest 0.05 and clamped to 1.40–2.00. |
+| `weight` | `1.5` | Rounded to the nearest 0.05 and clamped to 1.40–2.00. |
 | `semanticLabel` | null | Accessible name for a standalone icon. |
 
-Weight preserves local differences in stroke widths. Bold icons have a fixed weight unless the two variants share one drawing. Decorative icons are excluded from semantics by default. Label the surrounding button if it provides the action.
+Outline strokes use the selected width on a 24 × 24 grid. Dot patterns adjust their radii. Bold icons have a fixed weight unless the two variants share one drawing. Decorative icons are excluded from semantics by default. Label the surrounding button if it provides the action.
 
 ## License
 

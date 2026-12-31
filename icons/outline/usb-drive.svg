@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M12.742 7.592L16.408 11.258C18.344 13.194 18.344 14.318 16.408 16.254L12.382 20.28C10.446 22.216 9.322 22.216 7.386 20.28L3.72 16.614C1.784 14.678 1.784 13.554 3.72 11.618L7.746 7.592C9.682 5.656 10.806 5.656 12.742 7.592Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.632" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M11.561 6.411L15.043 2.929Q16.333 1.639 17.623 2.929L21.071 6.377Q22.361 7.667 21.071 8.957L17.589 12.439" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.632" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16.306 5.59L15.484 6.411" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.344" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M18.41 7.694L17.589 8.516" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.344" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M6.619 14.815L9.185 17.381" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.613" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12.742 7.592L16.408 11.258C18.344 13.194 18.344 14.318 16.408 16.254L12.382 20.28C10.446 22.216 9.322 22.216 7.386 20.28L3.72 16.614C1.784 14.678 1.784 13.554 3.72 11.618L7.746 7.592C9.682 5.656 10.806 5.656 12.742 7.592Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.561 6.411L15.043 2.929Q16.333 1.639 17.623 2.929L21.071 6.377Q22.361 7.667 21.071 8.957L17.589 12.439" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.306 5.59L15.484 6.411" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.41 7.694L17.589 8.516" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.619 14.815L9.185 17.381" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

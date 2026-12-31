@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-  <path d="M6.7 6.15Q6.7 2.14 10.71 2.14H13.29Q17.3 2.14 17.3 6.15Q17.3 8.36 12 10.71Q6.7 8.36 6.7 6.15Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M17.247 5.279Q19.04 5.51 19.87 6.66C21.31 8.67 21.96 12.21 21.96 17.72Q21.96 19.68 20 19.68L17.43 19.68Q17.43 21.77 15.34 21.77L8.66 21.77Q6.57 21.77 6.57 19.68L4 19.68Q2.04 19.68 2.04 17.72C2.04 12.21 2.69 8.67 4.13 6.66Q4.96 5.51 6.753 5.279" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.62" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M6.57 19.097L6.57 12.31" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M17.43 19.097L17.43 12.31" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.52 17.18L10.66 14.93H13.34L14.48 17.18" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.51" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.7 6.15Q6.7 2.14 10.71 2.14H13.29Q17.3 2.14 17.3 6.15Q17.3 8.36 12 10.71Q6.7 8.36 6.7 6.15Z" id="Line-01" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.247 5.279Q19.04 5.51 19.87 6.66C21.31 8.67 21.96 12.21 21.96 17.72Q21.96 19.68 20 19.68L17.43 19.68Q17.43 21.77 15.34 21.77L8.66 21.77Q6.57 21.77 6.57 19.68L4 19.68Q2.04 19.68 2.04 17.72C2.04 12.21 2.69 8.67 4.13 6.66Q4.96 5.51 6.753 5.279" id="Line-02" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M6.57 19.097L6.57 12.31" id="Line-03" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.43 19.097L17.43 12.31" id="Line-04" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.52 17.18L10.66 14.93H13.34L14.48 17.18" id="Line-05" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

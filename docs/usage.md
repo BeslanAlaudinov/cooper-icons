@@ -20,7 +20,7 @@ python scripts/export.py bookmark --style bold --color "#FC5028" --size 32
 | `--style` | `outline` | `outline` or `bold` |
 | `--size` | `24` | A positive integer in pixels |
 | `--color` | `currentColor` | `currentColor` or a six-digit hex color |
-| `--weight` | `1.70` | `1.40` to `2.00` in steps of `0.05` |
+| `--weight` | `1.50` | `1.40` to `2.00` in steps of `0.05` |
 
 ### Color and layer IDs
 
@@ -30,7 +30,7 @@ The export script removes editor layer IDs so repeated icons can share a page wi
 
 ### Stroke weight
 
-Weight shifts the original widths by the difference from 1.70. For example, changing the setting to 1.85 adds 0.15 units to each adjustable stroke. This preserves the differences between fine details and heavier outlines.
+The default width is 1.50 on the 24-unit grid. For example, `--weight 1.85` sets every adjustable line to 1.85. The visible width scales with the output size. At size 16, the default line is 1 px wide.
 
 Outline drawings and shared drawings support adjustable weight. Distinct Bold drawings have a fixed weight. Dot patterns use individual circle sizes for each setting.
 
@@ -47,7 +47,7 @@ Outline drawings and shared drawings support adjustable weight. Distinct Bold dr
 
 ## Search the catalog
 
-The [catalog](../packages/core/catalog.json) maps each icon ID to its primary category, English keywords and a `shared` flag. Optional fields list other categories, the base icon for a variant and per-weight circle radii. See the [TypeScript definitions](../packages/core/types.d.ts).
+The [catalog](../packages/core/catalog.json) maps each icon ID to its display `name`, primary category, English keywords and a `shared` flag. Optional fields list other categories, the base icon for a variant and per-weight circle radii. See the [TypeScript definitions](../packages/core/types.d.ts).
 
 This example runs in Python from the repository root.
 

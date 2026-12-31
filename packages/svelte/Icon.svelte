@@ -1,13 +1,13 @@
 <script>
   let {
     drawing, size = 24, color = 'currentColor', variant = 'outline',
-    weight = 1.7, title, ...props
+    weight = 1.5, title, ...props
   } = $props()
 
   const fixed = $derived(variant === 'bold' && drawing.bold !== null)
   const layers = $derived(fixed ? drawing.bold : drawing.outline)
   const slot = $derived(fixed || !Number.isFinite(weight)
-    ? 6
+    ? 2
     : Math.max(0, Math.min(12, Math.round(weight * 20) - 28)))
   const named = $derived(Boolean(title || props['aria-label'] || props['aria-labelledby']))
 
@@ -15,7 +15,7 @@
     const attrs = { ...source }
     if (source.stroke) {
       attrs.stroke = color
-      attrs['stroke-width'] = (Math.round(source['stroke-width'] * 1000) + (slot - 6) * 50) / 1000
+      if (!fixed) attrs['stroke-width'] = (28 + slot) / 20
     } else {
       attrs.fill = color
     }
